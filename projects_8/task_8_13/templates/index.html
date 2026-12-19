@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аналитика интернет-магазина — student_task</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>🛒 Аналитика базы данных интернет-магазина</h1>
+        <p>Интерактивный дашборд для PostgreSQL (база student_task)</p>
+    </header>
+
+    <div class="layout">
+
+        <aside class="controls">
+            <h2>Статистика цен</h2>
+            <button class="action-btn" data-action="metric" data-name="mean">Средняя цена</button>
+            <button class="action-btn" data-action="metric" data-name="median">Медианная цена</button>
+            <button class="action-btn" data-action="metric" data-name="total">Количество ценников</button>
+            <button class="action-btn" data-action="metric" data-name="max">Максимальная цена</button>
+
+            <h2>Графики</h2>
+            <button class="action-btn" data-action="chart" data-kind="histogram">Распределение цен (Hist)</button>
+            <button class="action-btn" data-action="chart" data-kind="categories">Цены по категориям (Bar)</button>
+
+            <button class="action-btn clear" id="clear-btn">🗑 Очистить</button>
+        </aside>
+
+        <main id="result-area">
+            <p class="placeholder">
+                ← Нажмите любую кнопку слева, чтобы рассчитать метрику или построить график
+            </p>
+        </main>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Учебный SPA-проект · Flask + PostgreSQL + Matplotlib</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эксперимент с единицами измерения в CSS</title>
+    <style>
+        /* Базовый размер шрифта (для шага 6 замените 16px на 20px) */
+        html, body {
+            font-family: "Arial", sans-serif;
+            font-size: 16px;
+        }
+
+        /* Общий стиль для всех 5 блоков */
+        .box {
+            border: 1px solid #4caf50;
+            padding: 12px;
+            margin-bottom: 10px;
+            background: #fafaf7;
+        }
+
+        /* Разные ширины в разных единицах измерения */
+        .size-px {
+            width: 200px;
+        }
+
+        .size-em {
+            width: 15em;
+        }
+
+        .size-rem {
+            width: 12rem;
+        }
+
+        .size-percent {
+            width: 50%;
+        }
+
+        .size-vw {
+            width: 30vw;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Сравнение единиц измерения ширины</h1>
+
+    <div class="box size-px">Блок 1 — ширина 200px (фиксированные пиксели)</div>
+    <div class="box size-em">Блок 2 — ширина 15em (относительно шрифта родителя)</div>
+    <div class="box size-rem">Блок 3 — ширина 12rem (относительно шрифта корневого html)</div>
+    <div class="box size-percent">Блок 4 — ширина 50% (половина ширины родительского контейнера)</div>
+    <div class="box size-vw">Блок 5 — ширина 30vw (30% от ширины видимого окна браузера)</div>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление через internal-стили</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background: #f8f9fa;
+            padding: 20px;
+        }
+        h1 {
+            color: #1d4f7c;
+            background: #e0eaff;
+            font-size: 26px;
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #b8d0ff;
+        }
+        p {
+            color: #222222;
+            background: #ffffff;
+            font-size: 16px;
+            padding: 12px;
+            margin: 15px 0;
+            border: 1px solid #dddddd;
+        }
+        ul {
+            background: #ffffff;
+            padding: 16px 16px 16px 36px;
+            margin: 15px 0;
+            border: 1px solid #cccccc;
+        }
+        li {
+            color: #1d4f7c;
+            font-size: 15px;
+            margin-bottom: 8px;
+            padding: 4px;
+            background: #f0f4ff;
+        }
+        a {
+            color: #1d4f7c;
+            font-weight: bold;
+        }
+        a:hover {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Способы подключения CSS к веб-странице</h1>
+
+    <p>
+        Встроенные или inline-стили записываются непосредственно внутри открывающего HTML-тега с помощью атрибута style. Такой способ имеет самый высокий приоритет среди обычных CSS-правил и действует только на один конкретный элемент.
+    </p>
+
+    <p>
+        Внутренние таблицы стилей размещаются внутри тега style в разделе head документа. Они удобны для небольших одностраничных сайтов и быстрых прототипов, когда не хочется создавать отдельный файл.
+    </p>
+
+    <p>
+        Внешние таблицы стилей подключаются через тег link и хранятся в отдельном файле с расширением css. Подробнее о работе каскадных таблиц стилей можно почитать в <a href="https://mozilla.org" target="_blank" rel="noopener noreferrer">документации MDN Web Docs</a>.
+    </p>
+
+    <ul>
+        <li>Inline-стили — для точечных правок и динамических изменений через JavaScript.</li>
+        <li>Internal-стили — для оформления одной изолированной страницы или прототипа.</li>
+        <li>External-стили — основной стандарт для многостраничных веб-приложений.</li>
+    </ul>
+
+</body>
+</html>

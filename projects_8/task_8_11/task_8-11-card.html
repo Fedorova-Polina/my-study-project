@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточка товара — task_8-11-card</title>
+    <style>
+        /*
+         * Многострочный комментарий:
+         * Оформление карточки товара с использованием
+         * всех изученных приёмов CSS из урока 8-11.
+         */
+        body {
+            font-family: "Segoe UI", "Arial", sans-serif; /* несколько шрифтов через запятую */
+            line-height: 1.5; /* число без единицы измерения */
+            background-color: #f4f6f9; /* цвет в формате HEX */
+            color: #1a1a2e;
+            margin: 40px;
+        }
+
+        /* Однострочный комментарий: группировка селекторов через запятую */
+        h1, h2, h3 {
+            color: #2e7d32;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        /* Базовый стиль карточки (один класс) */
+        .card {
+            max-width: 340px;
+            background-color: #ffffff;
+            border: 1px solid #e0e0dc; /* шорткат border */
+            border-radius: 10px;
+            padding: 20px 24px 22px 24px; /* шорткат padding с 4 значениями (верх право низ лево) */
+        }
+
+        /* Составной селектор: два класса на одном элементе (.card.product) */
+        .card.product {
+            border-left: 5px solid #4caf50;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .description {
+            color: #555555;
+            font-size: 14px;
+            margin-bottom: 14px;
+        }
+
+        .price {
+            font-size: 22px;
+            font-weight: bold;
+            color: #1a1a2e;
+            margin-bottom: 16px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        /* Ещё один составной селектор с двумя классами (.btn.btn-primary) */
+        .btn.btn-primary {
+            background-color: #4caf50;
+            color: #ffffff;
+        }
+
+        .btn.btn-primary:hover {
+            background-color: #388e3c;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card product">
+        <h2>Беспроводные наушники Sony</h2>
+        <p class="description">Полноразмерные наушники с активным шумоподавлением, мягкими амбушюрами и автономностью до 30 часов.</p>
+        <p class="price">1500 ₽</p>
+        <button class="btn btn-primary">Купить</button>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фотогалерея «Мой день»</title>
+</head>
+<body>
+
+    <h1>Фотогалерея «Мой день»</h1>
+    <p>История одного дня в фотографиях: от утреннего завтрака до вечернего отдыха.</p>
+
+    <!-- 1. Вводная картинка — loading="eager" -->
+    <figure>
+        <img src="images/01.jpg"
+             alt="Вкусный завтрак с яичницей, тостами, авокадо и чашкой кофе"
+             width="800" height="500"
+             loading="eager">
+        <figcaption>1. Утро начинается со вкусного и сытного завтрака перед выходом из дома.</figcaption>
+    </figure>
+
+    <hr>
+
+    <!-- 2. Картинка-ссылка, открывающая полный размер в новой вкладке -->
+    <figure>
+        <a href="images/02.jpg" target="_blank" rel="noopener noreferrer" title="Открыть фото в полном размере">
+            <img src="images/02.jpg"
+                 alt="Студенты в университетской аудитории на лекции"
+                 width="800" height="500"
+                 loading="lazy">
+        </a>
+        <figcaption>2. Утренние и дневные лекции в университете (нажмите на фото, чтобы открыть в полном размере).</figcaption>
+    </figure>
+
+    <hr>
+
+    <!-- 3. Ленивая загрузка -->
+    <figure>
+        <img src="images/03.jpg"
+             alt="Ланч-бокс с обедом и стаканчик кофе рядом с ноутбуком"
+             width="800" height="500"
+             loading="lazy">
+        <figcaption>3. Обеденный перерыв: вкусный ланч и кофе в разгар учебного дня.</figcaption>
+    </figure>
+
+    <hr>
+
+    <!-- 4. Ленивая загрузка -->
+    <figure>
+        <img src="images/04.jpg"
+             alt="Закат над Санкт-Петербургом с видом на мост и собор"
+             width="800" height="500"
+             loading="lazy">
+        <figcaption>4. Вечерняя прогулка по городу на закате после окончания пар.</figcaption>
+    </figure>
+
+    <hr>
+
+    <!-- 5. Ленивая загрузка -->
+    <figure>
+        <img src="images/05.jpg"
+             alt="Ноутбук с фильмом на фоне тёплых огоньков и ужина"
+             width="800" height="500"
+             loading="lazy">
+        <figcaption>5. Уютный домашний вечер за просмотром любимого фильма.</figcaption>
+    </figure>
+
+    <hr>
+
+    <!-- 6. Ленивая загрузка -->
+    <figure>
+        <img src="images/06.jpg"
+             alt="Сон в тёплой постели в конце дня"
+             width="800" height="500"
+             loading="lazy">
+        <figcaption>6. Спокойный сон и восстановление сил перед новым днём.</figcaption>
+    </figure>
+
+</body>
+</html>

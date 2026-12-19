@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика с псевдоклассами и атрибутами</title>
+    <style>
+        body {
+            font-family: "Arial", sans-serif;
+            line-height: 1.6;
+            color: #1a1a2e;
+            background-color: #f8f9fa;
+            max-width: 720px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            color: #1d4f7c;
+            margin-top: 28px;
+        }
+
+        /* 1. Стили списка и псевдоклассы позиции */
+        ol {
+            background: #ffffff;
+            border: 1px solid #d0d7de;
+            border-radius: 6px;
+            padding: 10px 20px 10px 38px;
+        }
+
+        li {
+            padding: 8px 6px;
+        }
+
+        /* Разделительная линия для всех пунктов, кроме первого (:not) */
+        li:not(:first-child) {
+            border-top: 1px solid #dddddd;
+        }
+
+        /* Выделить первый пункт */
+        li:first-child {
+            font-weight: bold;
+            color: #2e7d32;
+        }
+
+        /* Выделить последний пункт */
+        li:last-child {
+            font-style: italic;
+            color: #6a1b9a;
+        }
+
+        /* Бонус: каждый третий пункт */
+        li:nth-child(3n) {
+            background-color: #f0f4ff;
+        }
+
+        /* 2. Таблица с чередованием чётных строк (зебра) */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #ffffff;
+        }
+
+        th, td {
+            border: 1px solid #d0d7de;
+            padding: 10px 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #e0eaff;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f4f7;
+        }
+
+        /* 3. Ссылки, :hover и селектор по атрибуту ($= конец строки) */
+        a {
+            color: #1d4f7c;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #ff8c00;
+            text-decoration: underline;
+        }
+
+        a[href$=".pdf"] {
+            color: #d9534f;
+        }
+
+        /* 4. Форма, :required и :focus */
+        form {
+            background: #ffffff;
+            border: 1px solid #d0d7de;
+            border-radius: 6px;
+            padding: 16px;
+        }
+
+        input {
+            padding: 8px 10px;
+            margin-right: 10px;
+            border: 1px solid #cccccc;
+            border-radius: 4px;
+            outline: none;
+        }
+
+        /* Выделение обязательных полей */
+        input:required {
+            border-left: 4px solid #d9534f;
+        }
+
+        /* Подсветка поля при клике (фокусе) */
+        input:focus {
+            border-color: #4a90d9;
+            box-shadow: 0 0 0 3px rgba(74, 144, 217, 0.25);
+        }
+
+        button {
+            padding: 8px 16px;
+            background-color: #4caf50;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #388e3c;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Псевдоклассы и селекторы атрибутов в CSS</h1>
+
+    <h2>1. Нумерованный список (6 пунктов)</h2>
+    <ol>
+        <li>Первый пункт списка (выделен жирным зелёным через :first-child)</li>
+        <li>Второй пункт списка (с разделителем сверху через :not(:first-child))</li>
+        <li>Третий пункт списка (подсвечен фоном через бонусный :nth-child(3n))</li>
+        <li>Четвёртый пункт списка</li>
+        <li>Пятый пункт списка</li>
+        <li>Шестой пункт списка (выделен курсивом через :last-child и :nth-child(3n))</li>
+    </ol>
+
+    <h2>2. Таблица курсов (5 строк)</h2>
+    <table>
+        <tr>
+            <th>Модуль</th>
+            <th>Тема занятия</th>
+        </tr>
+        <tr>
+            <td>Модуль 1</td>
+            <td>Реляционные базы данных и язык SQL</td>
+        </tr>
+        <tr>
+            <td>Модуль 2</td>
+            <td>Анализ данных на Python (pandas и matplotlib)</td>
+        </tr>
+        <tr>
+            <td>Модуль 3</td>
+            <td>Семантическая вёрстка на HTML5</td>
+        </tr>
+        <tr>
+            <td>Модуль 4</td>
+            <td>Каскадные таблицы стилей и селекторы CSS</td>
+        </tr>
+    </table>
+
+    <h2>3. Ссылки разных типов</h2>
+    <p>
+        <a href="about.html">Внутренняя страница (about.html)</a> &nbsp;|&nbsp;
+        <a href="https://stepik.org" target="_blank" rel="noopener noreferrer">Внешний сайт (Stepik)</a> &nbsp;|&nbsp;
+        <a href="document.pdf">Скачать методичку (document.pdf)</a>
+    </p>
+
+    <h2>4. Форма обратной связи</h2>
+    <form action="#">
+        <input type="text" name="username" placeholder="Ваше имя">
+        <input type="email" name="email" placeholder="Ваш Email (обязательно)" required>
+        <button type="submit">Отправить</button>
+    </form>
+
+</body>
+</html>

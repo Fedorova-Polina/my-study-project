@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточки задач с приоритетами</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 650px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        /* 1. Общий стиль для всех карточек */
+        .card {
+            border: 1px solid #d0d7de;
+            border-radius: 6px;
+            padding: 16px;
+            margin-bottom: 14px;
+            background: #ffffff;
+        }
+        .card h3 {
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+        .card p {
+            margin-bottom: 0;
+            color: #444444;
+        }
+        /* 2–4. Цветная левая полоса в зависимости от приоритета */
+        .priority-high {
+            border-left: 6px solid #d9534f;
+        }
+        .priority-medium {
+            border-left: 6px solid #f0ad4e;
+        }
+        .priority-low {
+            border-left: 6px solid #5cb85c;
+        }
+        /* 5. Выделенная (главная) карточка — лёгкая тень и тёплый оттенок фона */
+        .featured {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+            background: #fffdf5;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Список учебных задач</h1>
+
+    <!-- Карточка 1: высокий приоритет + featured (красная полоса + тень и фон) -->
+    <div class="card priority-high featured">
+        <h3>Сдать лабораторную работу по HTML и CSS</h3>
+        <p>Завершить все задания восьмого модуля, проверить отображение страниц в браузере и отправить файлы преподавателю.</p>
+    </div>
+
+    <!-- Карточка 2: высокий приоритет -->
+    <div class="card priority-high">
+        <h3>Подготовиться к защите проекта по базам данных</h3>
+        <p>Повторить запросы с группировкой GROUP BY, объединением таблиц JOIN и построение графиков в matplotlib.</p>
+    </div>
+
+    <!-- Карточка 3: средний приоритет -->
+    <div class="card priority-medium">
+        <h3>Пройти модуль по SQL на платформе Stepik</h3>
+        <p>Решить практические задачи на фильтрацию данных и вложенные подзапросы в интерактивном тренажёре.</p>
+    </div>
+
+    <!-- Карточка 4: средний приоритет -->
+    <div class="card priority-medium">
+        <h3>Навести порядок в репозитории на GitHub</h3>
+        <p>Разложить выполненные скрипты по папкам и добавить понятное описание проекта в файл README.md.</p>
+    </div>
+
+    <!-- Карточка 5: низкий приоритет -->
+    <div class="card priority-low">
+        <h3>Изучить дополнительные свойства Flexbox</h3>
+        <p>Почитать документацию на MDN Web Docs о выравнивании карточек в сетке и адаптивной вёрстке.</p>
+    </div>
+
+    <!-- Карточка 6: низкий приоритет -->
+    <div class="card priority-low">
+        <h3>Подобрать цветовую палитру для итогового сайта</h3>
+        <p>Выбрать три гармоничных оттенка для оформления будущего личного портфолио.</p>
+    </div>
+
+</body>
+</html>
